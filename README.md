@@ -23,7 +23,7 @@ In closed beta on iOS and Android. Built solo: about 2,600 commits since Decembe
 | **Backend** | Convex for real-time data, server functions, scheduled jobs, webhooks, rate limiting and migrations. Clerk for auth. |
 | **Bank data** | Plaid end to end: OAuth linking, transaction sync, webhooks, liabilities, recurring streams, retries. Multi-currency throughout. |
 | **Billing** | RevenueCat across the App Store, Google Play and Stripe web billing, with entitlements enforced on the server. |
-| **AI** | A tool-calling assistant (Gemini, Vercel AI SDK, Convex Agent) that logs spending by voice or text, imports PDF and CSV statements and reads receipts on device. It asks before it writes anything, and every user has a daily cap with model costs tracked. |
+| **AI** | A tool-calling assistant (Gemini, Vercel AI SDK, Convex Agent) that logs spending by voice or text, imports PDF and CSV statements and reads receipts on device. Every user has a daily cap, with model costs tracked. |
 | **Quality** | About 600 Jest and Vitest test files, including financial-correctness and multi-currency suites. 50+ scripted AI conversations checked in CI. Maestro end-to-end flows and Sentry. |
 
 The code is private. I'm happy to walk through it on a call.
@@ -46,7 +46,6 @@ Contract frontend engineer on Gridmarket's energy and property platform, 2022 to
 ## How I work
 
 - **Tests ship with the feature.** Money math, map layers and AI replies all get checked before they reach a user.
-- **AI is a teammate with guardrails.** I work with Claude Code and Codex every day, keep their skills and briefs in the repo, and test AI features as strictly as everything else.
 - **I finish the unglamorous parts.** App Store review, billing edge cases, data migrations, help docs.
 - **Remote by default.** Fully remote since 2022, working across time zones.
 
@@ -71,6 +70,6 @@ ca5f10e  release: Buxly beta on iOS and Android
 
 **Daily:** TypeScript · React · React Native · Expo · Node.js · Convex  
 **Services:** Plaid · RevenueCat · Stripe · Clerk · REST and webhooks  
-**AI:** Vercel AI SDK · Gemini · tool calling · conversation evals · Claude Code · Codex  
+**AI:** Vercel AI SDK · Gemini · tool calling · conversation evals  
 **UI and data:** MUI · d3 · Nivo · DeckGL · Turf.js  
 **Quality:** Jest · Vitest · Playwright · Maestro · GitHub Actions · EAS · Sentry
