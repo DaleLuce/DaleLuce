@@ -5,7 +5,7 @@
 
 I've built production React for clients since 2022, and for the last two years I've been building **[Buxly](https://buxly.cash)** on my own: a cash-flow calendar for iOS, Android and web. That means the app, the backend, bank syncing, billing, an AI assistant and the release pipeline, all mine.
 
-Before I wrote code I spent 10+ years in print, and started a commercial printing company that's still running. I still work like an owner: what does the user actually need, what will it cost, and how will we know it works.
+Before I wrote code I co-founded a Brooklyn print shop that's still running, managed a cafe, and ran fulfillment for a big print and imaging company. I still work like an owner: what does the user actually need, what will it cost, and how will we know it works.
 
 **Open to contract work and remote roles.** The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/daleowenluce/).
 
@@ -15,7 +15,7 @@ Before I wrote code I spent 10+ years in print, and started a commercial printin
 
 > A calendar-first money app for people whose lives cross borders and currencies. Every paycheck, bill and transfer sits on the day it lands, so you can see what your cash looks like next month, not just last month.
 
-In closed beta on iOS and Android. Built solo: about 2,600 commits since December 2024.
+Live on the web and Android, with iOS in App Store review. Built solo: about 2,600 commits since December 2024.
 
 | | What I built |
 |---|---|
@@ -55,12 +55,13 @@ Contract frontend engineer on Gridmarket's energy and property platform, 2022 to
 
 ```console
 $ git log --oneline --reverse --author=dale
-0a11d0e  init: start a commercial printing company with about $500
-cafe16b  refactor: sell my share, then help open and run a cafe
+0a11d0e  init: co-found a Brooklyn print shop with a $500 loan
+cafe16b  feat: manage Brooklyn Commons, a cafe
+d06a1e8  feat: run dispatch and fulfillment at Duggal, team of 8 to 10
 f5a2022  feat: graduate Fullstack Academy and switch to code
 9d1f0e2  feat: join Gridmarket as a contract frontend engineer
 b0c51ee  feat: start Buxly, solo
-ca5f10e  release: Buxly beta on iOS and Android
+ca5f10e  release: Buxly on the web and Android
 (HEAD)   open to contract and remote roles
 ```
 
