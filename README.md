@@ -3,17 +3,17 @@
   <img alt="Dale Luce. Software engineer working in React, React Native and TypeScript." src="./assets/header-light.svg" width="100%">
 </picture>
 
-Hi, I'm Dale. I'm a software engineer and I mostly work in React, React Native and TypeScript.
+Hi, I'm Dale. I'm a software engineer and I mostly work in React, React Native and TypeScript. In 2024 I left NYC after 13 years and have been traveling since.
 
-Since 2022 I've been a contract frontend engineer at Gridmarket. For the last two years I've also been building [Buxly](https://buxly.cash), a personal finance app, on my own. I left NYC after 13 years in 2024 and have been traveling the world since.
+Since 2022 I've been a contract frontend engineer at Gridmarket. For the last two years I've also been building [Buxly](https://buxly.cash/), a personal finance app, on my own.
 
-I'm open to contract and full-time work, anywhere. The easiest way to reach me is [Daleluce87@gmail.com](mailto:Daleluce87@gmail.com).
+I'm open to contract and full-time work, anywhere. The easiest way to reach me is daleluce87@gmail.com.
 
 <br>
 
 ## Buxly
 
-Buxly is a calendar for your money. Paychecks, bills and transfers show up on the day they land, so you can see what next month will look like. It's built with a focus on digital nomads.
+Buxly is a calendar for your money. Paychecks, bills and transfers show up on the day they land, so you can see what next month will look like. It's built with digital nomads in mind.
 
 It's live on the web and Android, and the iOS version is in App Store review. I'm the only developer, so I've worked on every part of it:
 
@@ -23,19 +23,17 @@ It's live on the web and Android, and the iOS version is in App Store review. I'
 - There's an AI assistant (Gemini and the Vercel AI SDK) that can log spending from a voice note, import bank statements and read receipts.
 - It has around 600 test files, plus end-to-end tests with Maestro.
 
-The code is private, but I'm happy to walk through it on a call or create a test account if you are interested in looking around.
+The code is private, but I'm happy to walk through it on a call or set up a demo account if you'd like to look around.
 
 <br>
 
 ## Gridmarket
 
-I've been a contract frontend engineer at Gridmarket since 2022.
-
 - When I joined, I went through a backlog of bugs and fixed all the high-priority ones in my first couple of months.
 - Built 15+ pages, including customer onboarding, account management and property portfolio workflows.
 - Built map and data dashboards with Mapbox, DeckGL, Turf.js and Nivo.
 - Put together a shared MUI component library that the team uses to build new features.
-- Set up Playwright testing so bugs get caught before releases.
+- Built the Playwright test suite from scratch, so bugs get caught before releases.
 - Kept the React codebase up to date, including framework and dependency upgrades, and moved the project to a monorepo.
 
 <br>
@@ -46,5 +44,6 @@ TypeScript · React · React Native · Expo · Node.js · Convex
 Plaid · RevenueCat · Stripe · Clerk  
 Vercel AI SDK · Gemini  
 MUI · d3 · Nivo · DeckGL · Mapbox  
-Jest · Vitest · Playwright · Maestro · GitHub Actions · Sentry  
-Claude · Antigravity
+Jest · Vitest · Playwright · Maestro · GitHub Actions · Sentry
+
+Claude · Codex · Cursor · Antigravity

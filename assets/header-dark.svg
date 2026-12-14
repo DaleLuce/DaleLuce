@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="260" viewBox="0 0 880 260" role="img" aria-labelledby="t d"><title id="t">Dale Luce</title><desc id="d">Software engineer. A code editor window with a small TypeScript object: software engineer, builds for web, iOS and Android, open to contract and full-time work, anywhere.</desc><style>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="260" viewBox="0 0 880 260" role="img" aria-labelledby="t d"><title id="t">Dale Luce</title><desc id="d">Software engineer. A code editor window with a small TypeScript object: software engineer, builds for web, iOS and Android, works with React, React Native, TypeScript, Node.js and Convex, open to contract and full-time work, anywhere.</desc><style>
 .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
 .mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace}
 .fade{opacity:0;animation:pop .5s ease-out forwards}
@@ -14,22 +14,28 @@
 <text x="38" y="138" class="sans" font-size="46" font-weight="700" fill="#e6edf3">Dale Luce</text>
 <text x="40" y="174" class="sans" font-size="18" fill="#9198a1">Software engineer.</text>
 <text x="40" y="198" class="sans" font-size="18" fill="#9198a1">React, React Native and TypeScript.</text>
-<rect x="462" y="30" width="392" height="200" rx="10" fill="#161b22" stroke="#30363d"/>
-<line x1="462" y1="56" x2="854" y2="56" stroke="#30363d"/>
-<circle cx="476" cy="43" r="4" fill="#ff5f57"/>
-<circle cx="488" cy="43" r="4" fill="#febc2e"/>
-<circle cx="500" cy="43" r="4" fill="#28c840"/>
-<text x="658.0" y="47" text-anchor="middle" class="mono" font-size="11" fill="#6e7681">dale.ts</text>
-<text x="474" y="90" text-anchor="start" class="mono" font-size="10" fill="#6e7681" opacity=".6">1</text>
-<text class="fade mono" style="animation-delay:0.00s" x="494" y="90" font-size="12" xml:space="preserve"><tspan fill="#a371f7">const </tspan><tspan fill="#d29922">dale</tspan><tspan fill="#e6edf3"> = {</tspan></text>
-<text x="474" y="114" text-anchor="start" class="mono" font-size="10" fill="#6e7681" opacity=".6">2</text>
-<text class="fade mono" style="animation-delay:0.25s" x="494" y="114" font-size="12" xml:space="preserve"><tspan fill="#e6edf3">  role</tspan><tspan fill="#6e7681">: </tspan><tspan fill="#4493f8">"software engineer"</tspan><tspan fill="#6e7681">,</tspan></text>
-<text x="474" y="138" text-anchor="start" class="mono" font-size="10" fill="#6e7681" opacity=".6">3</text>
-<text class="fade mono" style="animation-delay:0.50s" x="494" y="138" font-size="12" xml:space="preserve"><tspan fill="#e6edf3">  builds</tspan><tspan fill="#6e7681">: [</tspan><tspan fill="#4493f8">"web"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#4493f8">"iOS"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#4493f8">"Android"</tspan><tspan fill="#6e7681">],</tspan></text>
-<text x="474" y="162" text-anchor="start" class="mono" font-size="10" fill="#6e7681" opacity=".6">4</text>
-<text class="fade mono" style="animation-delay:0.75s" x="494" y="162" font-size="12" xml:space="preserve"><tspan fill="#e6edf3">  stack</tspan><tspan fill="#6e7681">: [</tspan><tspan fill="#4493f8">"React"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#4493f8">"TypeScript"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#4493f8">"Convex"</tspan><tspan fill="#6e7681">],</tspan></text>
-<text x="474" y="186" text-anchor="start" class="mono" font-size="10" fill="#6e7681" opacity=".6">5</text>
-<text class="fade mono" style="animation-delay:1.00s" x="494" y="186" font-size="12" xml:space="preserve"><tspan fill="#e6edf3">  openTo</tspan><tspan fill="#6e7681">: [</tspan><tspan fill="#4493f8">"contract"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#4493f8">"full-time"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#4493f8">"anywhere"</tspan><tspan fill="#6e7681">],</tspan></text>
-<text x="474" y="210" text-anchor="start" class="mono" font-size="10" fill="#6e7681" opacity=".6">6</text>
-<text class="fade mono" style="animation-delay:1.25s" x="494" y="210" font-size="12" xml:space="preserve"><tspan fill="#e6edf3">};</tspan></text>
+<rect x="462" y="18" width="392" height="226" rx="10" fill="#161b22" stroke="#30363d"/>
+<line x1="462" y1="44" x2="854" y2="44" stroke="#30363d"/>
+<circle cx="476" cy="31" r="4" fill="#ff5f57"/>
+<circle cx="488" cy="31" r="4" fill="#febc2e"/>
+<circle cx="500" cy="31" r="4" fill="#28c840"/>
+<text x="658.0" y="35" text-anchor="middle" class="mono" font-size="11" fill="#6e7681">dale.ts</text>
+<text x="474" y="68" text-anchor="start" class="mono" font-size="10" fill="#6e7681" opacity=".6">1</text>
+<text class="fade mono" style="animation-delay:0.00s" x="494" y="68" font-size="12" xml:space="preserve"><tspan fill="#a371f7">const </tspan><tspan fill="#d29922">dale</tspan><tspan fill="#e6edf3"> = {</tspan></text>
+<text x="474" y="88" text-anchor="start" class="mono" font-size="10" fill="#6e7681" opacity=".6">2</text>
+<text class="fade mono" style="animation-delay:0.25s" x="494" y="88" font-size="12" xml:space="preserve"><tspan fill="#e6edf3">  role</tspan><tspan fill="#6e7681">: </tspan><tspan fill="#4493f8">"software engineer"</tspan><tspan fill="#6e7681">,</tspan></text>
+<text x="474" y="108" text-anchor="start" class="mono" font-size="10" fill="#6e7681" opacity=".6">3</text>
+<text class="fade mono" style="animation-delay:0.50s" x="494" y="108" font-size="12" xml:space="preserve"><tspan fill="#e6edf3">  builds</tspan><tspan fill="#6e7681">: [</tspan><tspan fill="#4493f8">"web"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#4493f8">"iOS"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#4493f8">"Android"</tspan><tspan fill="#6e7681">],</tspan></text>
+<text x="474" y="128" text-anchor="start" class="mono" font-size="10" fill="#6e7681" opacity=".6">4</text>
+<text class="fade mono" style="animation-delay:0.75s" x="494" y="128" font-size="12" xml:space="preserve"><tspan fill="#e6edf3">  stack</tspan><tspan fill="#6e7681">: [</tspan></text>
+<text x="474" y="148" text-anchor="start" class="mono" font-size="10" fill="#6e7681" opacity=".6">5</text>
+<text class="fade mono" style="animation-delay:1.00s" x="494" y="148" font-size="12" xml:space="preserve"><tspan fill="#6e7681">    </tspan><tspan fill="#4493f8">"React"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#4493f8">"React Native"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#4493f8">"TypeScript"</tspan><tspan fill="#6e7681">,</tspan></text>
+<text x="474" y="168" text-anchor="start" class="mono" font-size="10" fill="#6e7681" opacity=".6">6</text>
+<text class="fade mono" style="animation-delay:1.25s" x="494" y="168" font-size="12" xml:space="preserve"><tspan fill="#6e7681">    </tspan><tspan fill="#4493f8">"Node.js"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#4493f8">"Convex"</tspan><tspan fill="#6e7681">,</tspan></text>
+<text x="474" y="188" text-anchor="start" class="mono" font-size="10" fill="#6e7681" opacity=".6">7</text>
+<text class="fade mono" style="animation-delay:1.50s" x="494" y="188" font-size="12" xml:space="preserve"><tspan fill="#6e7681">  ],</tspan></text>
+<text x="474" y="208" text-anchor="start" class="mono" font-size="10" fill="#6e7681" opacity=".6">8</text>
+<text class="fade mono" style="animation-delay:1.75s" x="494" y="208" font-size="12" xml:space="preserve"><tspan fill="#e6edf3">  openTo</tspan><tspan fill="#6e7681">: [</tspan><tspan fill="#4493f8">"contract"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#4493f8">"full-time"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#4493f8">"anywhere"</tspan><tspan fill="#6e7681">],</tspan></text>
+<text x="474" y="228" text-anchor="start" class="mono" font-size="10" fill="#6e7681" opacity=".6">9</text>
+<text class="fade mono" style="animation-delay:2.00s" x="494" y="228" font-size="12" xml:space="preserve"><tspan fill="#e6edf3">};</tspan></text>
 </svg>
