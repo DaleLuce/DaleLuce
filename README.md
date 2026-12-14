@@ -34,8 +34,8 @@ I've been a contract frontend engineer at Gridmarket since 2022.
 - When I joined, I went through a backlog of bugs and fixed all the high-priority ones in my first couple of months.
 - Built 15+ pages, including customer onboarding, account management and property portfolio workflows.
 - Built map and data dashboards with Mapbox, DeckGL, Turf.js and Nivo.
-- Put together a shared MUI component library, which made new features about 25% faster to build.
-- Set up Playwright testing. We've had about 90% fewer issues after releases since then.
+- Put together a shared MUI component library that the team uses to build new features.
+- Set up Playwright testing so bugs get caught before releases.
 - Kept the React codebase up to date, including framework and dependency upgrades, and moved the project to a monorepo.
 
 <br>
