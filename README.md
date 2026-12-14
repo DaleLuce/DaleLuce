@@ -44,6 +44,5 @@ TypeScript · React · React Native · Expo · Node.js · Convex
 Plaid · RevenueCat · Stripe · Clerk  
 Vercel AI SDK · Gemini  
 MUI · d3 · Nivo · DeckGL · Mapbox  
-Jest · Vitest · Playwright · Maestro · GitHub Actions · Sentry
-
+Jest · Vitest · Playwright · Maestro · GitHub Actions · Sentry  
 Claude · Codex · Cursor · Antigravity
