@@ -1,151 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="260" viewBox="0 0 880 260" role="img" aria-labelledby="t d">
-<title id="t">Dale Luce</title><desc id="d">Full-stack TypeScript product engineer. A month calendar with a cash-flow line drawn across it, a nod to Buxly.</desc>
-<style>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="260" viewBox="0 0 880 260" role="img" aria-labelledby="t d"><title id="t">Dale Luce</title><desc id="d">Full-stack TypeScript product engineer. A code editor window showing a TypeScript object describing Dale: product engineer, ships web, iOS and Android, open to contract and full-time work, anywhere.</desc><style>
 .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
 .mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace}
-.cell{opacity:0;animation:pop .5s ease-out forwards}
-.line{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 2.4s cubic-bezier(.4,0,.2,1) .6s forwards}
-.dot{opacity:0;animation:pop .4s ease-out 2.9s forwards}
+.fade{opacity:0;animation:pop .5s ease-out forwards}
+.draw{stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 2s cubic-bezier(.4,0,.2,1) .4s forwards}
 .caret{animation:blink 1.1s steps(1) infinite}
 @keyframes pop{to{opacity:1}}
 @keyframes draw{to{stroke-dashoffset:0}}
 @keyframes blink{50%{opacity:0}}
-@media (prefers-reduced-motion: reduce){.cell,.dot{animation:none;opacity:1}.line{animation:none;stroke-dashoffset:0}.caret{animation:none}}
+@media (prefers-reduced-motion: reduce){.fade{animation:none;opacity:1}.draw{animation:none;stroke-dashoffset:0}.caret{animation:none}}
 </style>
 <rect width="880" height="260" rx="14" fill="#0d1117"/>
 <text x="40" y="78" class="mono" font-size="13" fill="#6e7681" letter-spacing="1.5">HI, I'M</text>
 <text x="38" y="124" class="sans" font-size="46" font-weight="700" fill="#e6edf3">Dale Luce</text>
 <text x="40" y="158" class="sans" font-size="18" fill="#9198a1">Full-stack TypeScript product engineer.</text>
 <text x="40" y="182" class="sans" font-size="18" fill="#9198a1">I build whole products, front to back.</text>
-<text x="40" y="222" class="mono" font-size="13" fill="#3fb950">$ open --to contract,remote<tspan class="caret" fill="#3fb950">▍</tspan></text>
-<text x="540.0" y="46" text-anchor="middle" class="mono" font-size="11" fill="#6e7681">S</text>
-<text x="586.0" y="46" text-anchor="middle" class="mono" font-size="11" fill="#6e7681">M</text>
-<text x="632.0" y="46" text-anchor="middle" class="mono" font-size="11" fill="#6e7681">T</text>
-<text x="678.0" y="46" text-anchor="middle" class="mono" font-size="11" fill="#6e7681">W</text>
-<text x="724.0" y="46" text-anchor="middle" class="mono" font-size="11" fill="#6e7681">T</text>
-<text x="770.0" y="46" text-anchor="middle" class="mono" font-size="11" fill="#6e7681">F</text>
-<text x="816.0" y="46" text-anchor="middle" class="mono" font-size="11" fill="#6e7681">S</text>
-<g class="cell" style="animation-delay:0.00s">
-<rect x="520" y="58" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="526" y="71" class="mono" font-size="9" fill="#6e7681">1</text>
-</g>
-<g class="cell" style="animation-delay:0.05s">
-<rect x="566" y="58" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="572" y="71" class="mono" font-size="9" fill="#6e7681">2</text>
-<rect x="591" y="86" width="9" height="4" rx="2" fill="#f85149" opacity=".8"/>
-</g>
-<g class="cell" style="animation-delay:0.10s">
-<rect x="612" y="58" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="618" y="71" class="mono" font-size="9" fill="#6e7681">3</text>
-</g>
-<g class="cell" style="animation-delay:0.15s">
-<rect x="658" y="58" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="664" y="71" class="mono" font-size="9" fill="#6e7681">4</text>
-</g>
-<g class="cell" style="animation-delay:0.20s">
-<rect x="704" y="58" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="710" y="71" class="mono" font-size="9" fill="#6e7681">5</text>
-<circle cx="734" cy="88" r="5" fill="#3fb950" opacity=".85"/>
-</g>
-<g class="cell" style="animation-delay:0.25s">
-<rect x="750" y="58" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="756" y="71" class="mono" font-size="9" fill="#6e7681">6</text>
-</g>
-<g class="cell" style="animation-delay:0.30s">
-<rect x="796" y="58" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="802" y="71" class="mono" font-size="9" fill="#6e7681">7</text>
-</g>
-<g class="cell" style="animation-delay:0.35s">
-<rect x="520" y="104" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="526" y="117" class="mono" font-size="9" fill="#6e7681">8</text>
-</g>
-<g class="cell" style="animation-delay:0.40s">
-<rect x="566" y="104" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="572" y="117" class="mono" font-size="9" fill="#6e7681">9</text>
-</g>
-<g class="cell" style="animation-delay:0.45s">
-<rect x="612" y="104" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="618" y="117" class="mono" font-size="9" fill="#6e7681">10</text>
-<rect x="637" y="132" width="9" height="4" rx="2" fill="#f85149" opacity=".8"/>
-</g>
-<g class="cell" style="animation-delay:0.50s">
-<rect x="658" y="104" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="664" y="117" class="mono" font-size="9" fill="#6e7681">11</text>
-</g>
-<g class="cell" style="animation-delay:0.55s">
-<rect x="704" y="104" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="710" y="117" class="mono" font-size="9" fill="#6e7681">12</text>
-</g>
-<g class="cell" style="animation-delay:0.60s">
-<rect x="750" y="104" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="756" y="117" class="mono" font-size="9" fill="#6e7681">13</text>
-</g>
-<g class="cell" style="animation-delay:0.65s">
-<rect x="796" y="104" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="802" y="117" class="mono" font-size="9" fill="#6e7681">14</text>
-<circle cx="826" cy="134" r="4" fill="#3fb950" opacity=".85"/>
-</g>
-<g class="cell" style="animation-delay:0.70s">
-<rect x="520" y="150" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="526" y="163" class="mono" font-size="9" fill="#6e7681">15</text>
-<rect x="545" y="178" width="12" height="4" rx="2" fill="#f85149" opacity=".8"/>
-</g>
-<g class="cell" style="animation-delay:0.75s">
-<rect x="566" y="150" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="572" y="163" class="mono" font-size="9" fill="#6e7681">16</text>
-</g>
-<g class="cell" style="animation-delay:0.80s">
-<rect x="612" y="150" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="618" y="163" class="mono" font-size="9" fill="#6e7681">17</text>
-</g>
-<g class="cell" style="animation-delay:0.85s">
-<rect x="658" y="150" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="664" y="163" class="mono" font-size="9" fill="#6e7681">18</text>
-</g>
-<g class="cell" style="animation-delay:0.90s">
-<rect x="704" y="150" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="710" y="163" class="mono" font-size="9" fill="#6e7681">19</text>
-<circle cx="734" cy="180" r="5" fill="#3fb950" opacity=".85"/>
-</g>
-<g class="cell" style="animation-delay:0.95s">
-<rect x="750" y="150" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="756" y="163" class="mono" font-size="9" fill="#6e7681">20</text>
-</g>
-<g class="cell" style="animation-delay:1.00s">
-<rect x="796" y="150" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="802" y="163" class="mono" font-size="9" fill="#6e7681">21</text>
-</g>
-<g class="cell" style="animation-delay:1.05s">
-<rect x="520" y="196" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="526" y="209" class="mono" font-size="9" fill="#6e7681">22</text>
-</g>
-<g class="cell" style="animation-delay:1.10s">
-<rect x="566" y="196" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="572" y="209" class="mono" font-size="9" fill="#6e7681">23</text>
-<rect x="591" y="224" width="9" height="4" rx="2" fill="#f85149" opacity=".8"/>
-</g>
-<g class="cell" style="animation-delay:1.15s">
-<rect x="612" y="196" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="618" y="209" class="mono" font-size="9" fill="#6e7681">24</text>
-</g>
-<g class="cell" style="animation-delay:1.20s">
-<rect x="658" y="196" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="664" y="209" class="mono" font-size="9" fill="#6e7681">25</text>
-</g>
-<g class="cell" style="animation-delay:1.25s">
-<rect x="704" y="196" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="710" y="209" class="mono" font-size="9" fill="#6e7681">26</text>
-</g>
-<g class="cell" style="animation-delay:1.30s">
-<rect x="750" y="196" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="756" y="209" class="mono" font-size="9" fill="#6e7681">27</text>
-</g>
-<g class="cell" style="animation-delay:1.35s">
-<rect x="796" y="196" width="40" height="40" rx="7" fill="#161b22" stroke="#21262d"/>
-<text x="802" y="209" class="mono" font-size="9" fill="#6e7681">28</text>
-<circle cx="826" cy="226" r="4" fill="#3fb950" opacity=".85"/>
-</g>
-<path class="line" d="M540.0,203.8 C541.7,206.5 546.8,217.9 550.2,220.0 C553.6,222.1 557.0,217.6 560.4,216.4 C563.9,215.3 567.3,220.7 570.7,212.9 C574.1,205.1 577.5,177.6 580.9,169.8 C584.3,162.0 587.7,167.4 591.1,166.3 C594.5,165.1 597.9,163.9 601.3,162.7 C604.7,161.5 608.1,160.3 611.6,159.1 C615.0,158.0 618.4,153.5 621.8,155.6 C625.2,157.7 628.6,169.7 632.0,171.8 C635.4,173.9 638.8,169.4 642.2,168.2 C645.6,167.0 649.0,165.9 652.4,164.7 C655.9,163.5 659.3,165.6 662.7,161.1 C666.1,156.6 669.5,135.7 672.9,137.8 C676.3,139.9 679.7,168.4 683.1,173.8 C686.5,179.2 689.9,171.4 693.3,170.2 C696.7,169.0 700.1,167.8 703.6,166.6 C707.0,165.5 710.4,170.9 713.8,163.1 C717.2,155.3 720.6,127.8 724.0,120.0 C727.4,112.2 730.8,117.6 734.2,116.5 C737.6,115.3 741.0,114.1 744.4,112.9 C747.9,111.7 751.3,107.2 754.7,109.3 C758.1,111.4 761.5,123.4 764.9,125.5 C768.3,127.7 771.7,123.2 775.1,122.0 C778.5,120.8 781.9,119.6 785.3,118.4 C788.7,117.2 792.1,116.1 795.6,114.9 C799.0,113.7 802.4,115.8 805.8,111.3 C809.2,106.8 814.3,91.9 816.0,88.0" fill="none" stroke="#4493f8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-<circle class="dot" cx="816.0" cy="88.0" r="5" fill="#4493f8"/>
-<g class="dot"><rect x="738.0" y="62.0" width="70" height="18" rx="9" fill="#0d1117" stroke="#4493f8" stroke-width="1"/><text class="mono" x="773.0" y="75.0" text-anchor="middle" font-size="11" fill="#4493f8">projected</text></g>
+<text x="40" y="222" class="mono" font-size="13" fill="#3fb950">$ open --to contract,full-time,anywhere<tspan class="caret">▍</tspan></text>
+<rect x="462" y="30" width="392" height="200" rx="10" fill="#161b22" stroke="#30363d"/>
+<line x1="462" y1="56" x2="854" y2="56" stroke="#30363d"/>
+<circle cx="476" cy="43" r="4" fill="#ff5f57"/>
+<circle cx="488" cy="43" r="4" fill="#febc2e"/>
+<circle cx="500" cy="43" r="4" fill="#28c840"/>
+<text x="658.0" y="47" text-anchor="middle" class="mono" font-size="11" fill="#6e7681">dale.ts</text>
+<text x="474" y="82" text-anchor="start" class="mono" font-size="10" fill="#6e7681" opacity=".6">1</text>
+<text class="fade mono" style="animation-delay:0.00s" x="494" y="82" font-size="12" xml:space="preserve"><tspan fill="#a371f7">export const </tspan><tspan fill="#d29922">dale</tspan><tspan fill="#e6edf3"> = {</tspan></text>
+<text x="474" y="104" text-anchor="start" class="mono" font-size="10" fill="#6e7681" opacity=".6">2</text>
+<text class="fade mono" style="animation-delay:0.25s" x="494" y="104" font-size="12" xml:space="preserve"><tspan fill="#e6edf3">  role</tspan><tspan fill="#6e7681">: </tspan><tspan fill="#4493f8">"product engineer"</tspan><tspan fill="#6e7681">,</tspan></text>
+<text x="474" y="126" text-anchor="start" class="mono" font-size="10" fill="#6e7681" opacity=".6">3</text>
+<text class="fade mono" style="animation-delay:0.50s" x="494" y="126" font-size="12" xml:space="preserve"><tspan fill="#e6edf3">  ships</tspan><tspan fill="#6e7681">: [</tspan><tspan fill="#4493f8">"web"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#4493f8">"iOS"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#4493f8">"Android"</tspan><tspan fill="#6e7681">],</tspan></text>
+<text x="474" y="148" text-anchor="start" class="mono" font-size="10" fill="#6e7681" opacity=".6">4</text>
+<text class="fade mono" style="animation-delay:0.75s" x="494" y="148" font-size="12" xml:space="preserve"><tspan fill="#e6edf3">  stack</tspan><tspan fill="#6e7681">: [</tspan><tspan fill="#4493f8">"React"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#4493f8">"TypeScript"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#4493f8">"Convex"</tspan><tspan fill="#6e7681">],</tspan></text>
+<text x="474" y="170" text-anchor="start" class="mono" font-size="10" fill="#6e7681" opacity=".6">5</text>
+<text class="fade mono" style="animation-delay:1.00s" x="494" y="170" font-size="12" xml:space="preserve"><tspan fill="#e6edf3">  owns</tspan><tspan fill="#6e7681">: </tspan><tspan fill="#4493f8">"front to back"</tspan><tspan fill="#6e7681">,</tspan></text>
+<text x="474" y="192" text-anchor="start" class="mono" font-size="10" fill="#6e7681" opacity=".6">6</text>
+<text class="fade mono" style="animation-delay:1.25s" x="494" y="192" font-size="12" xml:space="preserve"><tspan fill="#e6edf3">  openTo</tspan><tspan fill="#6e7681">: [</tspan><tspan fill="#4493f8">"contract"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#4493f8">"full-time"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#4493f8">"anywhere"</tspan><tspan fill="#6e7681">],</tspan></text>
+<text x="474" y="214" text-anchor="start" class="mono" font-size="10" fill="#6e7681" opacity=".6">7</text>
+<text class="fade mono" style="animation-delay:1.50s" x="494" y="214" font-size="12" xml:space="preserve"><tspan fill="#e6edf3">} </tspan><tspan fill="#a371f7">satisfies </tspan><tspan fill="#d29922">Engineer</tspan><tspan fill="#e6edf3">;</tspan></text>
 </svg>

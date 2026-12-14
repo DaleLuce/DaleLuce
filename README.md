@@ -7,7 +7,7 @@ I've built production React for clients since 2022, and for the last two years I
 
 Before I wrote code I co-founded a Brooklyn print shop that's still running, managed a cafe, and ran fulfillment for a big print and imaging company. I still work like an owner: what does the user actually need, what will it cost, and how will we know it works.
 
-**Open to contract work and remote roles.** The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/daleowenluce/).
+**Open to contract and full-time roles, anywhere.** The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/daleowenluce/).
 
 <br>
 
@@ -47,7 +47,7 @@ Contract frontend engineer on Gridmarket's energy and property platform, 2022 to
 
 - **Tests ship with the feature.** Money math, map layers and AI replies all get checked before they reach a user.
 - **I finish the unglamorous parts.** App Store review, billing edge cases, data migrations, help docs.
-- **Remote by default.** Fully remote since 2022, working across time zones.
+- **At home on remote teams.** Fully remote since 2022, working across time zones.
 
 <br>
 
@@ -62,7 +62,7 @@ f5a2022  feat: graduate Fullstack Academy and switch to code
 9d1f0e2  feat: join Gridmarket as a contract frontend engineer
 b0c51ee  feat: start Buxly, solo
 ca5f10e  release: Buxly on the web and Android
-(HEAD)   open to contract and remote roles
+(HEAD)   open to contract and full-time roles, anywhere
 ```
 
 <br>
