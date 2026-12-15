@@ -1,4 +1,4 @@
-<picture>
+<!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <img alt="Dale Luce. Software engineer working in React, React Native and TypeScript." src="./assets/header-light.svg" width="100%">
 </picture>
@@ -45,4 +45,4 @@ Plaid · RevenueCat · Stripe · Clerk
 Vercel AI SDK · Gemini  
 MUI · d3 · Nivo · DeckGL · Mapbox  
 Jest · Vitest · Playwright · Maestro · GitHub Actions · Sentry  
-Claude · Codex · Cursor · Antigravity
+Claude · Codex · Cursor · Antigravity -->
